@@ -1,0 +1,13 @@
+{
+  "name": "storyboard-skills",
+  "owner": "zjingyu474-design",
+  "url": "https://github.com/zjingyu474-design/storyboard-skills",
+  "category": "skill",
+  "description": {
+    "en": "Four low-face-swap storyboard skills: character/scene asset locking, fast lens and lighting direction, multi-platform reference compiling, and axis and lighting continuity checking.",
+    "zh": "四个低串脸分镜技能：角色/场景资产锁、极速焦段布光导演、多平台低串脸引用编译、轴线光影穿帮校验。"
+  },
+  "npm": "@zjy/storyboard-skills",
+  "install": "@zjy/storyboard-skills",
+  "added": "2026-12-16"
+}
