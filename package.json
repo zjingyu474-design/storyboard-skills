@@ -1,0 +1,43 @@
+{
+  "name": "@zjy/storyboard-skills",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Four low-face-swap storyboard skills for AI image/video production: character and scene asset locking, fast lens and lighting direction, multi-platform reference compiling, and axis and lighting continuity checking.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zjingyu474-design/storyboard-skills.git"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "storyboard",
+    "skill",
+    "faceswap",
+    "lighting",
+    "axis"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
